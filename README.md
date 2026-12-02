@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Aqta builds AI verification products that ensure autonomous agents act within approved parameters. Their flagship Seal product checks and signs AI decisions before they are executed, providing an auditable receipt. Testera offers free language‑learning AI tutors in over 20 languages. Based in Dublin, the team combines AI safety expertise with cloud security and risk consulting to create transparent, verifiable AI workflows for enterprises and developers.
+Aqta (Aqta Technologies Limited, Dublin) builds Seal and Testera. Seal produces signed decision records for AI systems - a gateway checks each model call or agent tool action against the operator's policy and any human approval, then signs the decision with Ed25519 so anyone can verify it offline against Aqta's published key, starting with supplier payments. Testera offers free AI voice tutors and language games for speaking practice, Irish first.
 
-**Areas:** AI · Verification · Transparency · Dublin · Startup
+**Areas:** Artificial Intelligence · Verification · Transparency · Dublin · Startups
 
 ## Aqta on APIs.io
 
@@ -74,19 +74,25 @@ Everything profiled for Aqta is published on APIs.io rather than in this reposit
 
 ### APIs (1)
 
-- [Seal API](https://apis.io/apis/aqta-ai/seal-api/) — API for Aqta's Seal product providing AI verification and receipt generation.
+- [Seal API](https://apis.io/apis/aqta-ai/seal-api/) — Seal API for authorizing agent actions and model calls against operator policy and returning Ed25519-signed decision receipts, plus the public attestation…
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [aqta-ai-mcp.yml](https://apis.io/servers/aqta-ai/aqta-ai-mcp-yml/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Aqta Ai Domain Security](https://apis.io/security/aqta-ai/aqta-ai-domain-security/)
-- [Aqta Ai Trust Center](https://apis.io/security/aqta-ai/aqta-ai-trust-center/)
-- [Aqta Ai Vulnerability Disclosure](https://apis.io/security/aqta-ai/aqta-ai-vulnerability-disclosure/)
+- [Aqta Domain Security](https://apis.io/security/aqta-ai/aqta-ai-domain-security/)
+- [Aqta Trust Center](https://apis.io/security/aqta-ai/aqta-ai-trust-center/)
+- [Aqta Vulnerability Disclosure](https://apis.io/security/aqta-ai/aqta-ai-vulnerability-disclosure/)
 
 ## Where to find this API
 
@@ -94,6 +100,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://aqta.ai/)
 - [Documentation](https://doc.aqta.ai/)
+- [API reference](https://app.aqta.ai/docs)
 - [Support](https://app.aqta.ai/support)
 - [Blog](https://aqta.ai/blog)
 - [Security](https://app.aqta.ai/security)
@@ -105,18 +112,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 21.8** — emerging · rubric 0.25.0 · scored 2026-11-01
+**Kin Score 28.7** — thin · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
-| Discoverability | 58.3 |
+| Discoverability | 86.7 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 31.6 |
-| Developer ergonomics | 16.7 |
-| Access clarity | 36.8 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 44.7 |
 
-**Agent readiness 3.1** — human-only
+**Agent readiness 3.4** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -141,6 +148,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
 
